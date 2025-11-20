@@ -1,0 +1,13 @@
+{
+    "name": "Lava Syntax Highlighting Theme",
+    "type": "dark",
+    "colors": {},
+    "tokenColors": [
+        {
+            "scope": ["comment.block.lava"],
+            "settings": {
+                "foreground": "#00ff00"
+            }
+        }
+    ]
+}

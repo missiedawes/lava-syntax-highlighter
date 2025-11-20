@@ -1,0 +1,31 @@
+{
+    "scopeName": "source.lava",
+    "name": "Lava",
+    "patterns": [
+        {
+            "name": "comment.block.lava",
+            "begin": "/-",
+            "end": "-/"
+        },
+        {
+            "name": "keyword.control.lava",
+            "match": "\\b(if|else|for|while|return|function|end)\\b"
+        },
+        {
+            "name": "string.quoted.double.lava",
+            "begin": "\"",
+            "end": "\""
+        },
+        {
+            "name": "constant.numeric.lava",
+            "match": "\\b\\d+(?:\\.\\d+)?\\b"
+        },
+        {
+            "name": "variable.lava",
+            "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*\\b"
+        }
+    ],
+    "repository": {},
+    "fileTypes": ["lava"],
+    "uuid": "d1e7a1b0-0000-0000-0000-000000000001"
+}
